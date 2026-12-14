@@ -1,6 +1,6 @@
 {
   "name": "@goodandready/dsh-session-control",
-  "version": "0.2.14",
+  "version": "0.2.16",
   "description": "Session management for the DeepSeek Harness sidebar: pin conversations, search their contents, read archived transcripts, historical session search agent tool, and hide the noise",
   "license": "MIT",
   "type": "module",
@@ -43,7 +43,8 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.2",
-    "@deepseek-ai/dsh-tools": "*"
+    "@deepseek-ai/dsh-tools": "^0.1.7-rc.2 || ^0.2.0-rc.1 || >=0.3.0-alpha.1 <0.4.0-0",
+    "@deepseek-ai/schemastery": "^3.18.4"
   },
   "scripts": {
     "test": "node --test test/*.test.mjs"
@@ -55,5 +56,11 @@
   "homepage": "https://github.com/GooDAnDReaDY/dsh-session-control#readme",
   "bugs": {
     "url": "https://github.com/GooDAnDReaDY/dsh-session-control/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.4"
   }
 }

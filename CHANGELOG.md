@@ -1,4 +1,22 @@
+## 0.2.16 (2026-12-14)
+
+- #114: `@deepseek-ai/dsh-tools` peer ?????? ?? `*` ? ????? ???????? `^0.1.7-rc.2 || ^0.2.0-rc.1 || >=0.3.0-alpha.1 <0.4.0-0`; ???????? `engines.dsh` ? 0.3-arm.
+- #113: ?????? `lib/client.js` (3157 ?????) ???????????????? ? DESIGN ??? ?????????? ?????????? ? ???????? ??????????; ???????? ????? ??????? (cap 3200) ? ???? ??????????.
+
 # Changelog
+
+## 0.2.15
+
+### Fixed
+- Read routes now trust the host session first: `guardRoute()` checks `connection.requestRejection` before any legacy Bearer header, so a request carrying a foreign `Authorization` (SSO proxy, gateway) no longer gets 403 while the host admits it; a rejecting host still wins over a matching token (#110).
+- Bearer comparison uses `crypto.timingSafeEqual` with a length check, and the fallback reads `DSH_SESSION_CONTROL_AUTH_TOKEN` before the shared legacy name (#110).
+- Settings v2 compatibility from the October branch is included: the card registers through `configForms.whileServed`, the retired `settings.plugin.item` seat is gone, and slot disposal errors are logged (#64, #66, #68).
+
+### Changed
+- `lib/index.js` split from 934 into wiring (534) plus `lib/routes/{transcript,titles,export-batch,sizes,handoff,handoff-summary}.js` (#111).
+
+### Tests
+- Added route-guard cases for the new order, namespaced token and length mismatch; added a line-budget guard.
 
 Формат — [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/),
 версии — [SemVer](https://semver.org/lang/ru/).
