@@ -95,6 +95,14 @@ graph LR
 
 ---
 
+## Requirements
+
+- DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0` with the `web` profile.
+- Node.js `^20.19.0` or `>=22.12.0`.
+- The `sidebar.workspaces` slot provided by the standard DSH web profile.
+- Optional: `@deepseek-ai/dsh-tools` for the `session_search` agent tool.
+- Optional: a configured provider and model in the settings card for model-written handoff summaries.
+
 ## Installation
 
 Install via the `dsh` CLI for your web profile:
@@ -220,7 +228,7 @@ Navigate to **Settings → Plugins → Plugin Settings → Session Control**:
 | `searchSnippetLength` | `number` | `200` | Maximum character length of the context snippet extracted around match |
 | `searchTimeoutMs` | `number` | `30000` | Query timeout in milliseconds |
 
-All settings are stored on the host and synchronize across client instances.
+All settings are stored on the host and synchronize across client instances. If host settings are unavailable, the sidebar falls back to browser storage and shows a notice that changes will not sync.
 
 ---
 
@@ -287,7 +295,7 @@ tokens, accounts, host names or local paths appear in the image.
 
 ## Compatibility
 
-- Tested with DeepSeek Harness `0.1.5-alpha.1` and `0.1.6-alpha.2` (descriptor-based `sessionPersistence`, `configForms` settings, optional `dsh-tools`).
+- Compatible with DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0` (descriptor-based `sessionPersistence`, `configForms` settings, optional `dsh-tools`).
 - Compatible with Node.js `^20.19.0` or `>=22.12.0`.
 - Seamlessly integrates alongside `@goodandready/dsh-lanmode`, `@goodandready/dsh-kanban`, `@goodandready/dsh-cron`, and other DSH plugins.
 

@@ -1,3 +1,20 @@
+## 0.2.17 (2026-12-17)
+
+### Fixed
+- Session transcript tail reads: when `sessionPersistence.stat()` cannot report `eventCount`, read the full log and take the tail instead of returning the head as complete (#116).
+- Truncation notices now distinguish shown messages from event totals (#117).
+- Batch Markdown export uses session titles from the client and derives a title from the log head when none is cached (#118).
+- Host settings write failures are surfaced in the UI; settings status reports `loading`, `ready`, `local`, and `unavailable`, and `writable` follows the host snapshot (#119, #120).
+- `isHumanRequest` filters only known injected prefixes, so user messages starting with `<` stay in transcripts, titles and handoffs (#123).
+- `dsh.client.inject` declares `@deepseek-ai/dsh-client-store` and `@deepseek-ai/dsh-client-ui-primitives` (#121).
+- Fork/forkClean and bulk export resolve workspaces and surface errors in the panel (#128, #129).
+- Modals trap focus and expose ARIA labels; QuickJump filters expose `aria-pressed`, RowMenu supports arrow keys (#127).
+- `@deepseek-ai/dsh-tools` is marked as an optional peer; README compatibility matches `engines.dsh` (#124, #125).
+- Tests are portable to Windows/UNC paths and assert the manifest/README contracts (#122, #126).
+
+### Changed
+- `lib/client.js` is 3250 lines; the documented exception cap was raised to 3250 with a split-before-next-feature note (#113).
+- Documentation updated: 137 tests, package size, local settings fallback, and the archived-session comment.
 ## 0.2.16 (2026-12-14)
 
 - #114: `@deepseek-ai/dsh-tools` peer ?????? ?? `*` ? ????? ???????? `^0.1.7-rc.2 || ^0.2.0-rc.1 || >=0.3.0-alpha.1 <0.4.0-0`; ???????? `engines.dsh` ? 0.3-arm.

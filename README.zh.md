@@ -95,6 +95,14 @@ graph LR
 
 ---
 
+## 环境要求
+
+- DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0`，使用 `web` profile。
+- Node.js `^20.19.0` 或 `>=22.12.0`。
+- 标准 DSH Web profile 提供的 `sidebar.workspaces` 插槽。
+- 可选：`@deepseek-ai/dsh-tools`，用于 `session_search` 智能体工具。
+- 可选：在设置卡片中配置 provider 和 model，用于模型生成的 handoff 摘要。
+
 ## 安装方法
 
 通过 `dsh` CLI 为 web profile 安装：
@@ -206,7 +214,7 @@ DSH 的对话视图会把会话的全部事件同时保留在页面中。在超�
 | `searchSnippetLength` | `number` | `200` | 匹配上下文摘要的最大字符长度 |
 | `searchTimeoutMs` | `number` | `30000` | 检索超时时间（毫秒） |
 
-所有设置均持久保存在宿主端并在所有客户端间同步。
+所有设置均持久保存在宿主端并在所有客户端间同步。如果宿主设置不可用，侧边栏会回退到浏览器存储，并提示更改不会同步。
 
 ---
 
@@ -256,7 +264,7 @@ DSH 的对话视图会把会话的全部事件同时保留在页面中。在超�
 
 ## 兼容性
 
-- 经验证支持 DeepSeek Harness `0.1.2-rc.1` 与 `0.1.3-alpha.1`。
+- 兼容 DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0`。
 - 支持 Node.js `^20.19.0` 或 `>=22.12.0`。
 - 与 `@goodandready/dsh-lanmode`、`@goodandready/dsh-kanban`、`@goodandready/dsh-cron` 等 DSH 插件无缝协同工作。
 
