@@ -1,3 +1,9 @@
+## 0.2.18 (2026-12-19)
+
+- DSH 0.3 Desktop (#136): updater and status routes honor the admitted owner Peer from the DSH 0.3 WebServer for shell-forwarded requests; legacy checks remain.
+- Hygiene (#137): replaced silent void-catch blocks in lib/workspace.js with noteSuppressed debug logging.
+- Tests: added Desktop peer cases.
+
 ## 0.2.17 (2026-12-17)
 
 ### Fixed
