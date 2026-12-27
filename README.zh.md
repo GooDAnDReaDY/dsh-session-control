@@ -97,7 +97,7 @@ graph LR
 
 ## 环境要求
 
-- DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0`，使用 `web` profile。
+- DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0`，使用 `web` profile。
 - Node.js `^20.19.0` 或 `>=22.12.0`。
 - 标准 DSH Web profile 提供的 `sidebar.workspaces` 插槽。
 - 可选：`@deepseek-ai/dsh-tools`，用于 `session_search` 智能体工具。
@@ -264,7 +264,7 @@ DSH 的对话视图会把会话的全部事件同时保留在页面中。在超�
 
 ## 兼容性
 
-- 兼容 DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0`。
+- 兼容 DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0`。
 - 支持 Node.js `^20.19.0` 或 `>=22.12.0`。
 - 与 `@goodandready/dsh-lanmode`、`@goodandready/dsh-kanban`、`@goodandready/dsh-cron` 等 DSH 插件无缝协同工作。
 

@@ -97,7 +97,7 @@ graph LR
 
 ## Требования
 
-- DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0` с профилем `web`.
+- DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0` с профилем `web`.
 - Node.js `^20.19.0` или `>=22.12.0`.
 - Слот `sidebar.workspaces`, который предоставляет штатный веб-профиль DSH.
 - Опционально: `@deepseek-ai/dsh-tools` для агентского инструмента `session_search`.
@@ -278,7 +278,7 @@ dsh plugin --profile web remove @goodandready/dsh-session-control
 
 ## Совместимость
 
-- DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0`.
+- DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0`.
 - Node.js `^20.19.0` или `>=22.12.0`.
 - Полная совместимость с `@goodandready/dsh-lanmode`, `@goodandready/dsh-kanban`, `@goodandready/dsh-cron` и другими плагинами DSH.
 

@@ -97,7 +97,7 @@ graph LR
 
 ## Requirements
 
-- DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0` with the `web` profile.
+- DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0` with the `web` profile.
 - Node.js `^20.19.0` or `>=22.12.0`.
 - The `sidebar.workspaces` slot provided by the standard DSH web profile.
 - Optional: `@deepseek-ai/dsh-tools` for the `session_search` agent tool.
@@ -295,7 +295,7 @@ tokens, accounts, host names or local paths appear in the image.
 
 ## Compatibility
 
-- Compatible with DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0` (descriptor-based `sessionPersistence`, `configForms` settings, optional `dsh-tools`).
+- Compatible with DeepSeek Harness `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0` (descriptor-based `sessionPersistence`, `configForms` settings, optional `dsh-tools`).
 - Compatible with Node.js `^20.19.0` or `>=22.12.0`.
 - Seamlessly integrates alongside `@goodandready/dsh-lanmode`, `@goodandready/dsh-kanban`, `@goodandready/dsh-cron`, and other DSH plugins.
 
